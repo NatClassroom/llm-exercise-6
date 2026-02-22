@@ -1,0 +1,13 @@
+[project]
+name = "llm-exercise-6"
+version = "0.1.0"
+description = "Code Execution & MCP Lab"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "mcp>=1.0.0",
+    "python-dotenv",
+    "numpy",
+    "pandas",
+    "matplotlib",
+]

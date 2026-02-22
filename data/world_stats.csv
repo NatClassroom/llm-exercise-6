@@ -1,0 +1,31 @@
+country,continent,population_millions,gdp_billion_usd,area_km2,life_expectancy,literacy_rate,co2_emissions_mt
+China,Asia,1412,17963,9596961,78.2,96.8,11472
+India,Asia,1408,3385,3287263,70.8,74.4,2693
+United States,North America,334,25462,9833520,78.5,99.0,5057
+Indonesia,Asia,275,1319,1904569,71.7,96.0,619
+Brazil,South America,214,1920,8515767,75.9,93.2,457
+Pakistan,Asia,229,376,881912,67.3,58.0,213
+Nigeria,Africa,218,477,923768,52.7,62.0,92
+Bangladesh,Asia,170,460,147570,72.4,74.7,89
+Russia,Europe,144,2240,17098242,73.2,99.7,1756
+Mexico,North America,128,1414,1964375,75.0,95.4,408
+Japan,Asia,125,4231,377975,84.8,99.0,1067
+Ethiopia,Africa,120,126,1104300,65.0,51.8,18
+Philippines,Asia,113,404,300000,71.2,98.2,157
+Egypt,Africa,104,476,1002450,72.0,71.2,235
+Vietnam,Asia,98,409,331212,75.4,95.8,283
+Germany,Europe,84,4072,357022,81.3,99.0,674
+Thailand,Asia,72,536,513120,78.7,93.8,257
+United Kingdom,Europe,67,3070,243610,81.8,99.0,341
+France,Europe,68,2778,640679,82.5,99.0,306
+Italy,Europe,59,2010,301340,83.5,99.2,326
+South Korea,Asia,52,1665,100210,83.7,98.0,616
+South Africa,Africa,60,405,1219090,64.9,87.0,435
+Colombia,South America,51,343,1141748,77.3,95.6,82
+Kenya,Africa,54,110,580367,61.4,81.5,19
+Australia,Oceania,26,1675,7692024,83.4,99.0,381
+Argentina,South America,46,641,2780400,76.5,99.0,166
+Poland,Europe,38,688,312685,78.7,99.8,306
+Canada,North America,39,2139,9984670,82.4,99.0,565
+Saudi Arabia,Asia,36,1061,2149690,76.9,97.6,588
+Ghana,Africa,33,77,238533,64.1,79.0,17
